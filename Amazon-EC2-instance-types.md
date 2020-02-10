@@ -13,3 +13,10 @@ H1 Features: Powered by 2.3GHZ Intel Xeon E52686 v4 processors.
 Upto 16TB of HDD storage.
 Spot instances: Spare compute capacity in the AWS cloud available to you at steep discounts compared to On-Demand prices.
 EC2 Spot enables you to optimize your costs on the AWS cloud and scale your application's throughput upto 10X for the same budget.
+EC2 Spot instances benefits:
+Reduce costs
+pasuse and resume
+Familiar interface
+Scale your application
+Unlock new opportunities
+Integrated anywhere
