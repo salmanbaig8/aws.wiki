@@ -11,3 +11,5 @@ Machine/Deep Learning, high performance computing etc.
 Storage optimized: H1, I3, D2 , instances feature upto 16TB of HDD based local storage, deliver high risk throughput and a balance of compute and memory.
 H1 Features: Powered by 2.3GHZ Intel Xeon E52686 v4 processors.
 Upto 16TB of HDD storage.
+Spot instances: Spare compute capacity in the AWS cloud available to you at steep discounts compared to On-Demand prices.
+EC2 Spot enables you to optimize your costs on the AWS cloud and scale your application's throughput upto 10X for the same budget.
